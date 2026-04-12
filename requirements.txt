@@ -1,0 +1,5 @@
+lightgbm>=3.3
+scikit-learn>=1.0
+numpy
+pandas
+joblib
